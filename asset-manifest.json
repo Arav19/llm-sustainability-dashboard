@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/llm-sustainability-dashboard/static/css/main.968e7f79.css",
+    "main.js": "/llm-sustainability-dashboard/static/js/main.6b215833.js",
+    "static/js/453.fead6421.chunk.js": "/llm-sustainability-dashboard/static/js/453.fead6421.chunk.js",
+    "index.html": "/llm-sustainability-dashboard/index.html",
+    "main.968e7f79.css.map": "/llm-sustainability-dashboard/static/css/main.968e7f79.css.map",
+    "main.6b215833.js.map": "/llm-sustainability-dashboard/static/js/main.6b215833.js.map",
+    "453.fead6421.chunk.js.map": "/llm-sustainability-dashboard/static/js/453.fead6421.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.968e7f79.css",
+    "static/js/main.6b215833.js"
+  ]
+}
